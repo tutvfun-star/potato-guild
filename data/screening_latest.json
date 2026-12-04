@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T08:02:54.908889+00:00",
+  "generated_at": "2026-12-04T15:14:55.442730+00:00",
   "universe_size": 133,
   "candidates": [
     {
@@ -9,14 +9,14 @@
       "reasons": [
         "ROE 41.6% (높은 자본 효율성, 15% 초과)"
       ],
-      "price": 201000.0,
-      "change_pct": 2.81,
+      "price": NaN,
+      "change_pct": NaN,
       "pe_ratio": null,
       "pe_ratio_note": null,
       "pb_ratio": null,
       "pb_ratio_note": null,
       "roe": 0.41577,
-      "rsi": 47.56
+      "rsi": 52.25
     },
     {
       "ticker": "000660.KS",
@@ -25,14 +25,14 @@
       "reasons": [
         "ROE 92.5% (높은 자본 효율성, 15% 초과)"
       ],
-      "price": 1337000.0,
-      "change_pct": 3.56,
+      "price": NaN,
+      "change_pct": NaN,
       "pe_ratio": null,
       "pe_ratio_note": null,
       "pb_ratio": null,
       "pb_ratio_note": null,
       "roe": 0.92541003,
-      "rsi": 58.8
+      "rsi": 66.44
     },
     {
       "ticker": "402340.KS",
@@ -41,14 +41,14 @@
       "reasons": [
         "ROE 93.7% (높은 자본 효율성, 15% 초과)"
       ],
-      "price": 851000.0,
-      "change_pct": 1.79,
+      "price": NaN,
+      "change_pct": NaN,
       "pe_ratio": null,
       "pe_ratio_note": null,
       "pb_ratio": null,
       "pb_ratio_note": null,
       "roe": 0.93711,
-      "rsi": 58.26
+      "rsi": 67.53
     },
     {
       "ticker": "207940.KS",
@@ -57,14 +57,14 @@
       "reasons": [
         "ROE 16.7% (높은 자본 효율성, 15% 초과)"
       ],
-      "price": 1308000.0,
-      "change_pct": 0.23,
+      "price": NaN,
+      "change_pct": NaN,
       "pe_ratio": null,
       "pe_ratio_note": null,
       "pb_ratio": null,
       "pb_ratio_note": null,
       "roe": 0.16715,
-      "rsi": 34.81
+      "rsi": 32.42
     },
     {
       "ticker": "329180.KS",
@@ -73,14 +73,14 @@
       "reasons": [
         "ROE 29.2% (높은 자본 효율성, 15% 초과)"
       ],
-      "price": 272500.0,
-      "change_pct": 4.21,
+      "price": NaN,
+      "change_pct": NaN,
       "pe_ratio": null,
       "pe_ratio_note": null,
       "pb_ratio": null,
       "pb_ratio_note": null,
       "roe": 0.29247,
-      "rsi": 50.73
+      "rsi": 51.23
     },
     {
       "ticker": "034730.KS",
@@ -89,30 +89,14 @@
       "reasons": [
         "ROE 38.9% (높은 자본 효율성, 15% 초과)"
       ],
-      "price": 570000.0,
-      "change_pct": 2.89,
+      "price": NaN,
+      "change_pct": NaN,
       "pe_ratio": null,
       "pe_ratio_note": null,
       "pb_ratio": null,
       "pb_ratio_note": null,
       "roe": 0.38901,
-      "rsi": 59.68
-    },
-    {
-      "ticker": "010120.KS",
-      "name": "LS ELECTRIC",
-      "score": 2,
-      "reasons": [
-        "ROE 19.9% (높은 자본 효율성, 15% 초과)"
-      ],
-      "price": 172000.0,
-      "change_pct": 13.38,
-      "pe_ratio": null,
-      "pe_ratio_note": null,
-      "pb_ratio": null,
-      "pb_ratio_note": null,
-      "roe": 0.19916001,
-      "rsi": 72.65
+      "rsi": 65.12
     },
     {
       "ticker": "298040.KS",
@@ -121,30 +105,14 @@
       "reasons": [
         "ROE 25.1% (높은 자본 효율성, 15% 초과)"
       ],
-      "price": 2404000.0,
-      "change_pct": 13.61,
+      "price": NaN,
+      "change_pct": NaN,
       "pe_ratio": null,
       "pe_ratio_note": null,
       "pb_ratio": null,
       "pb_ratio_note": null,
       "roe": 0.2509,
-      "rsi": 69.35
-    },
-    {
-      "ticker": "267260.KS",
-      "name": "HD현대일렉트릭",
-      "score": 2,
-      "reasons": [
-        "ROE 41.2% (높은 자본 효율성, 15% 초과)"
-      ],
-      "price": 592000.0,
-      "change_pct": 20.08,
-      "pe_ratio": null,
-      "pe_ratio_note": null,
-      "pb_ratio": null,
-      "pb_ratio_note": null,
-      "roe": 0.41205,
-      "rsi": 74.38
+      "rsi": 72.35
     },
     {
       "ticker": "042660.KS",
@@ -153,14 +121,46 @@
       "reasons": [
         "ROE 30.2% (높은 자본 효율성, 15% 초과)"
       ],
-      "price": 52200.0,
-      "change_pct": 6.21,
+      "price": NaN,
+      "change_pct": NaN,
       "pe_ratio": null,
       "pe_ratio_note": null,
       "pb_ratio": null,
       "pb_ratio_note": null,
       "roe": 0.30212,
-      "rsi": 57.72
+      "rsi": 61.54
+    },
+    {
+      "ticker": "009540.KS",
+      "name": "한국조선해양",
+      "score": 2,
+      "reasons": [
+        "ROE 25.8% (높은 자본 효율성, 15% 초과)"
+      ],
+      "price": NaN,
+      "change_pct": NaN,
+      "pe_ratio": null,
+      "pe_ratio_note": null,
+      "pb_ratio": null,
+      "pb_ratio_note": null,
+      "roe": 0.25823,
+      "rsi": 58.82
+    },
+    {
+      "ticker": "042700.KS",
+      "name": "한미반도체",
+      "score": 2,
+      "reasons": [
+        "ROE 26.6% (높은 자본 효율성, 15% 초과)"
+      ],
+      "price": NaN,
+      "change_pct": NaN,
+      "pe_ratio": null,
+      "pe_ratio_note": null,
+      "pb_ratio": null,
+      "pb_ratio_note": null,
+      "roe": 0.26596,
+      "rsi": 56.88
     }
   ]
 }
