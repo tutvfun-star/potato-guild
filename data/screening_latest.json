@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T21:32:15.860753+00:00",
+  "generated_at": "2026-12-10T23:20:57.255344+00:00",
   "universe_size": 133,
   "candidates": [
     {
@@ -9,14 +9,14 @@
       "reasons": [
         "ROE 41.6% (높은 자본 효율성, 15% 초과)"
       ],
-      "price": 187000.0,
-      "change_pct": 0.81,
+      "price": 186900.0,
+      "change_pct": 2.47,
       "pe_ratio": null,
       "pe_ratio_note": null,
       "pb_ratio": null,
       "pb_ratio_note": null,
       "roe": 0.41577,
-      "rsi": 46.13
+      "rsi": 52.05
     },
     {
       "ticker": "000660.KS",
@@ -25,14 +25,14 @@
       "reasons": [
         "ROE 92.5% (높은 자본 효율성, 15% 초과)"
       ],
-      "price": 1270000.0,
-      "change_pct": 2.92,
+      "price": 1268000.0,
+      "change_pct": 3.17,
       "pe_ratio": null,
       "pe_ratio_note": null,
       "pb_ratio": null,
       "pb_ratio_note": null,
       "roe": 0.92541003,
-      "rsi": 59.27
+      "rsi": 61.43
     },
     {
       "ticker": "402340.KS",
@@ -41,14 +41,14 @@
       "reasons": [
         "ROE 93.7% (높은 자본 효율성, 15% 초과)"
       ],
-      "price": 770000.0,
-      "change_pct": 0.39,
+      "price": 744000.0,
+      "change_pct": 0.95,
       "pe_ratio": null,
       "pe_ratio_note": null,
       "pb_ratio": null,
       "pb_ratio_note": null,
       "roe": 0.93711,
-      "rsi": 55.95
+      "rsi": 57.27
     },
     {
       "ticker": "207940.KS",
@@ -57,14 +57,14 @@
       "reasons": [
         "ROE 16.7% (높은 자본 효율성, 15% 초과)"
       ],
-      "price": 1364000.0,
-      "change_pct": 1.94,
+      "price": 1460000.0,
+      "change_pct": 2.1,
       "pe_ratio": null,
       "pe_ratio_note": null,
       "pb_ratio": null,
       "pb_ratio_note": null,
       "roe": 0.16715,
-      "rsi": 49.69
+      "rsi": 63.36
     },
     {
       "ticker": "329180.KS",
@@ -73,14 +73,14 @@
       "reasons": [
         "ROE 29.2% (높은 자본 효율성, 15% 초과)"
       ],
-      "price": 260500.0,
-      "change_pct": 3.37,
+      "price": 265000.0,
+      "change_pct": 0.38,
       "pe_ratio": null,
       "pe_ratio_note": null,
       "pb_ratio": null,
       "pb_ratio_note": null,
       "roe": 0.29247,
-      "rsi": 52.16
+      "rsi": 59.0
     },
     {
       "ticker": "034730.KS",
@@ -89,14 +89,14 @@
       "reasons": [
         "ROE 38.9% (높은 자본 효율성, 15% 초과)"
       ],
-      "price": 596000.0,
-      "change_pct": 2.41,
+      "price": 602000.0,
+      "change_pct": 1.69,
       "pe_ratio": null,
       "pe_ratio_note": null,
       "pb_ratio": null,
       "pb_ratio_note": null,
       "roe": 0.38901,
-      "rsi": 65.68
+      "rsi": 72.15
     },
     {
       "ticker": "010120.KS",
@@ -105,14 +105,14 @@
       "reasons": [
         "ROE 19.9% (높은 자본 효율성, 15% 초과)"
       ],
-      "price": 153400.0,
-      "change_pct": 0.26,
+      "price": 153500.0,
+      "change_pct": 0.33,
       "pe_ratio": null,
       "pe_ratio_note": null,
       "pb_ratio": null,
       "pb_ratio_note": null,
       "roe": 0.19916001,
-      "rsi": 66.29
+      "rsi": 71.94
     },
     {
       "ticker": "298040.KS",
@@ -121,14 +121,14 @@
       "reasons": [
         "ROE 25.1% (높은 자본 효율성, 15% 초과)"
       ],
-      "price": 2194000.0,
-      "change_pct": -0.18,
+      "price": 2219000.0,
+      "change_pct": 3.84,
       "pe_ratio": null,
       "pe_ratio_note": null,
       "pb_ratio": null,
       "pb_ratio_note": null,
       "roe": 0.2509,
-      "rsi": 65.86
+      "rsi": 67.69
     },
     {
       "ticker": "267260.KS",
@@ -137,14 +137,14 @@
       "reasons": [
         "ROE 41.2% (높은 자본 효율성, 15% 초과)"
       ],
-      "price": 544000.0,
-      "change_pct": -2.16,
+      "price": 533000.0,
+      "change_pct": 4.92,
       "pe_ratio": null,
       "pe_ratio_note": null,
       "pb_ratio": null,
       "pb_ratio_note": null,
       "roe": 0.41205,
-      "rsi": 69.07
+      "rsi": 67.34
     },
     {
       "ticker": "042660.KS",
@@ -153,14 +153,14 @@
       "reasons": [
         "ROE 30.2% (높은 자본 효율성, 15% 초과)"
       ],
-      "price": 50500.0,
-      "change_pct": 3.38,
+      "price": 52600.0,
+      "change_pct": 2.53,
       "pe_ratio": null,
       "pe_ratio_note": null,
       "pb_ratio": null,
       "pb_ratio_note": null,
       "roe": 0.30212,
-      "rsi": 60.94
+      "rsi": 70.67
     }
   ]
 }
