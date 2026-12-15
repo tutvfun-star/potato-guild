@@ -1,7 +1,24 @@
 {
-  "generated_at": "2026-12-11T23:50:55.534046+00:00",
+  "generated_at": "2026-12-15T02:28:11.134744+00:00",
   "universe_size": 133,
   "candidates": [
+    {
+      "ticker": "003230.KS",
+      "name": "삼양식품",
+      "score": 3,
+      "reasons": [
+        "ROE 34.8% (높은 자본 효율성, 15% 초과)",
+        "RSI 26.48 (과매도 구간, 저가 매수 기회 가능성)"
+      ],
+      "price": 1190000.0,
+      "change_pct": -2.62,
+      "pe_ratio": null,
+      "pe_ratio_note": null,
+      "pb_ratio": null,
+      "pb_ratio_note": null,
+      "roe": 0.3483,
+      "rsi": 26.48
+    },
     {
       "ticker": "005930.KS",
       "name": "삼성전자",
@@ -9,14 +26,14 @@
       "reasons": [
         "ROE 41.6% (높은 자본 효율성, 15% 초과)"
       ],
-      "price": 175900.0,
-      "change_pct": -5.89,
+      "price": 171900.0,
+      "change_pct": -2.05,
       "pe_ratio": null,
       "pe_ratio_note": null,
       "pb_ratio": null,
       "pb_ratio_note": null,
       "roe": 0.41577,
-      "rsi": 49.18
+      "rsi": 50.84
     },
     {
       "ticker": "000660.KS",
@@ -25,14 +42,14 @@
       "reasons": [
         "ROE 92.5% (높은 자본 효율성, 15% 초과)"
       ],
-      "price": 1165000.0,
-      "change_pct": -8.12,
+      "price": 1141000.0,
+      "change_pct": -4.2,
       "pe_ratio": null,
       "pe_ratio_note": null,
       "pb_ratio": null,
       "pb_ratio_note": null,
       "roe": 0.92541003,
-      "rsi": 55.95
+      "rsi": 59.01
     },
     {
       "ticker": "402340.KS",
@@ -41,14 +58,14 @@
       "reasons": [
         "ROE 93.7% (높은 자본 효율성, 15% 초과)"
       ],
-      "price": 680000.0,
-      "change_pct": -8.6,
+      "price": 662000.0,
+      "change_pct": -3.64,
       "pe_ratio": null,
       "pe_ratio_note": null,
       "pb_ratio": null,
       "pb_ratio_note": null,
       "roe": 0.93711,
-      "rsi": 50.0
+      "rsi": 53.08
     },
     {
       "ticker": "207940.KS",
@@ -57,14 +74,14 @@
       "reasons": [
         "ROE 16.7% (높은 자본 효율성, 15% 초과)"
       ],
-      "price": 1447000.0,
-      "change_pct": -0.89,
+      "price": 1428000.0,
+      "change_pct": -6.05,
       "pe_ratio": null,
       "pe_ratio_note": null,
       "pb_ratio": null,
       "pb_ratio_note": null,
       "roe": 0.16715,
-      "rsi": 73.45
+      "rsi": 57.58
     },
     {
       "ticker": "329180.KS",
@@ -74,13 +91,30 @@
         "ROE 29.2% (높은 자본 효율성, 15% 초과)"
       ],
       "price": 259500.0,
-      "change_pct": -2.08,
+      "change_pct": -2.99,
       "pe_ratio": null,
       "pe_ratio_note": null,
       "pb_ratio": null,
       "pb_ratio_note": null,
       "roe": 0.29247,
-      "rsi": 60.82
+      "rsi": 58.51
+    },
+    {
+      "ticker": "086790.KS",
+      "name": "하나금융지주",
+      "score": 2,
+      "reasons": [
+        "ROE 9.2% (양호한 수익성, 8% 초과)",
+        "RSI 25.59 (과매도 구간, 저가 매수 기회 가능성)"
+      ],
+      "price": 102400.0,
+      "change_pct": -10.57,
+      "pe_ratio": null,
+      "pe_ratio_note": null,
+      "pb_ratio": null,
+      "pb_ratio_note": null,
+      "roe": 0.09207,
+      "rsi": 25.59
     },
     {
       "ticker": "034730.KS",
@@ -89,14 +123,14 @@
       "reasons": [
         "ROE 38.9% (높은 자본 효율성, 15% 초과)"
       ],
-      "price": 572000.0,
-      "change_pct": -4.98,
+      "price": 547000.0,
+      "change_pct": -5.53,
       "pe_ratio": null,
       "pe_ratio_note": null,
       "pb_ratio": null,
       "pb_ratio_note": null,
       "roe": 0.38901,
-      "rsi": 69.51
+      "rsi": 70.97
     },
     {
       "ticker": "010120.KS",
@@ -105,14 +139,14 @@
       "reasons": [
         "ROE 19.9% (높은 자본 효율성, 15% 초과)"
       ],
-      "price": 142900.0,
-      "change_pct": -6.91,
+      "price": 142200.0,
+      "change_pct": -1.18,
       "pe_ratio": null,
       "pe_ratio_note": null,
       "pb_ratio": null,
       "pb_ratio_note": null,
       "roe": 0.19916001,
-      "rsi": 64.88
+      "rsi": 64.98
     },
     {
       "ticker": "298040.KS",
@@ -121,46 +155,14 @@
       "reasons": [
         "ROE 25.1% (높은 자본 효율성, 15% 초과)"
       ],
-      "price": 2080000.0,
-      "change_pct": -6.26,
+      "price": 2032000.0,
+      "change_pct": -1.07,
       "pe_ratio": null,
       "pe_ratio_note": null,
       "pb_ratio": null,
       "pb_ratio_note": null,
       "roe": 0.2509,
-      "rsi": 63.57
-    },
-    {
-      "ticker": "267260.KS",
-      "name": "HD현대일렉트릭",
-      "score": 2,
-      "reasons": [
-        "ROE 41.2% (높은 자본 효율성, 15% 초과)"
-      ],
-      "price": 511000.0,
-      "change_pct": -4.13,
-      "pe_ratio": null,
-      "pe_ratio_note": null,
-      "pb_ratio": null,
-      "pb_ratio_note": null,
-      "roe": 0.41205,
-      "rsi": 65.33
-    },
-    {
-      "ticker": "042660.KS",
-      "name": "한화오션",
-      "score": 2,
-      "reasons": [
-        "ROE 30.2% (높은 자본 효율성, 15% 초과)"
-      ],
-      "price": 50400.0,
-      "change_pct": -4.18,
-      "pe_ratio": null,
-      "pe_ratio_note": null,
-      "pb_ratio": null,
-      "pb_ratio_note": null,
-      "roe": 0.30212,
-      "rsi": 70.67
+      "rsi": 65.21
     }
   ]
 }
