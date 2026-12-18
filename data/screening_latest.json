@@ -1,23 +1,40 @@
 {
-  "generated_at": "2026-12-17T13:39:44.956137+00:00",
+  "generated_at": "2026-12-18T13:12:25.423559+00:00",
   "universe_size": 133,
   "candidates": [
+    {
+      "ticker": "071050.KS",
+      "name": "한국금융지주",
+      "score": 3,
+      "reasons": [
+        "ROE 20.1% (높은 자본 효율성, 15% 초과)",
+        "RSI 26.58 (과매도 구간, 저가 매수 기회 가능성)"
+      ],
+      "price": 138500.0,
+      "change_pct": 1.24,
+      "pe_ratio": null,
+      "pe_ratio_note": null,
+      "pb_ratio": null,
+      "pb_ratio_note": null,
+      "roe": 0.20086999,
+      "rsi": 26.58
+    },
     {
       "ticker": "003230.KS",
       "name": "삼양식품",
       "score": 3,
       "reasons": [
         "ROE 34.8% (높은 자본 효율성, 15% 초과)",
-        "RSI 23.46 (과매도 구간, 저가 매수 기회 가능성)"
+        "RSI 13.41 (과매도 구간, 저가 매수 기회 가능성)"
       ],
-      "price": 1165000.0,
-      "change_pct": -2.1,
+      "price": 1138000.0,
+      "change_pct": -2.32,
       "pe_ratio": null,
       "pe_ratio_note": null,
       "pb_ratio": null,
       "pb_ratio_note": null,
       "roe": 0.3483,
-      "rsi": 23.46
+      "rsi": 13.41
     },
     {
       "ticker": "214450.KQ",
@@ -25,16 +42,16 @@
       "score": 3,
       "reasons": [
         "ROE 23.2% (높은 자본 효율성, 15% 초과)",
-        "RSI 25.77 (과매도 구간, 저가 매수 기회 가능성)"
+        "RSI 25.64 (과매도 구간, 저가 매수 기회 가능성)"
       ],
-      "price": 231500.0,
-      "change_pct": -4.93,
+      "price": 230000.0,
+      "change_pct": -0.65,
       "pe_ratio": null,
       "pe_ratio_note": null,
       "pb_ratio": null,
       "pb_ratio_note": null,
       "roe": 0.23194,
-      "rsi": 25.77
+      "rsi": 25.64
     },
     {
       "ticker": "005930.KS",
@@ -43,14 +60,14 @@
       "reasons": [
         "ROE 41.6% (높은 자본 효율성, 15% 초과)"
       ],
-      "price": 179000.0,
-      "change_pct": 2.87,
+      "price": 178100.0,
+      "change_pct": -0.5,
       "pe_ratio": null,
       "pe_ratio_note": null,
       "pb_ratio": null,
       "pb_ratio_note": null,
       "roe": 0.41577,
-      "rsi": 49.93
+      "rsi": 38.44
     },
     {
       "ticker": "000660.KS",
@@ -59,14 +76,14 @@
       "reasons": [
         "ROE 92.5% (높은 자본 효율성, 15% 초과)"
       ],
-      "price": 1224000.0,
-      "change_pct": 4.08,
+      "price": 1225000.0,
+      "change_pct": 0.08,
       "pe_ratio": null,
       "pe_ratio_note": null,
       "pb_ratio": null,
       "pb_ratio_note": null,
       "roe": 0.92541003,
-      "rsi": 58.38
+      "rsi": 48.92
     },
     {
       "ticker": "402340.KS",
@@ -75,14 +92,14 @@
       "reasons": [
         "ROE 93.7% (높은 자본 효율성, 15% 초과)"
       ],
-      "price": 722000.0,
-      "change_pct": 2.7,
+      "price": 712000.0,
+      "change_pct": -1.39,
       "pe_ratio": null,
       "pe_ratio_note": null,
       "pb_ratio": null,
       "pb_ratio_note": null,
       "roe": 0.93711,
-      "rsi": 54.22
+      "rsi": 41.52
     },
     {
       "ticker": "207940.KS",
@@ -91,14 +108,14 @@
       "reasons": [
         "ROE 16.7% (높은 자본 효율성, 15% 초과)"
       ],
-      "price": 1405000.0,
-      "change_pct": 0.36,
+      "price": 1377000.0,
+      "change_pct": -1.99,
       "pe_ratio": null,
       "pe_ratio_note": null,
       "pb_ratio": null,
       "pb_ratio_note": null,
       "roe": 0.16715,
-      "rsi": 56.4
+      "rsi": 54.21
     },
     {
       "ticker": "329180.KS",
@@ -107,14 +124,14 @@
       "reasons": [
         "ROE 29.2% (높은 자본 효율성, 15% 초과)"
       ],
-      "price": 259000.0,
-      "change_pct": -1.89,
+      "price": 275000.0,
+      "change_pct": 6.18,
       "pe_ratio": null,
       "pe_ratio_note": null,
       "pb_ratio": null,
       "pb_ratio_note": null,
       "roe": 0.29247,
-      "rsi": 55.48
+      "rsi": 60.57
     },
     {
       "ticker": "034730.KS",
@@ -123,14 +140,14 @@
       "reasons": [
         "ROE 38.9% (높은 자본 효율성, 15% 초과)"
       ],
-      "price": 560000.0,
-      "change_pct": 2.0,
+      "price": 531000.0,
+      "change_pct": -5.18,
       "pe_ratio": null,
       "pe_ratio_note": null,
       "pb_ratio": null,
       "pb_ratio_note": null,
       "roe": 0.38901,
-      "rsi": 67.08
+      "rsi": 50.9
     },
     {
       "ticker": "010120.KS",
@@ -139,30 +156,14 @@
       "reasons": [
         "ROE 19.9% (높은 자본 효율성, 15% 초과)"
       ],
-      "price": 151300.0,
-      "change_pct": 2.79,
+      "price": 154900.0,
+      "change_pct": 2.38,
       "pe_ratio": null,
       "pe_ratio_note": null,
       "pb_ratio": null,
       "pb_ratio_note": null,
       "roe": 0.19916001,
-      "rsi": 66.52
-    },
-    {
-      "ticker": "298040.KS",
-      "name": "효성중공업",
-      "score": 2,
-      "reasons": [
-        "ROE 25.1% (높은 자본 효율성, 15% 초과)"
-      ],
-      "price": 2189000.0,
-      "change_pct": 2.91,
-      "pe_ratio": null,
-      "pe_ratio_note": null,
-      "pb_ratio": null,
-      "pb_ratio_note": null,
-      "roe": 0.2509,
-      "rsi": 66.71
+      "rsi": 63.99
     }
   ]
 }
