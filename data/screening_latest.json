@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T14:12:16.086764+00:00",
+  "generated_at": "2026-12-28T17:07:35.080674+00:00",
   "universe_size": 133,
   "candidates": [
     {
@@ -8,16 +8,16 @@
       "score": 3,
       "reasons": [
         "ROE 34.8% (높은 자본 효율성, 15% 초과)",
-        "RSI 19.66 (과매도 구간, 저가 매수 기회 가능성)"
+        "RSI 20.14 (과매도 구간, 저가 매수 기회 가능성)"
       ],
-      "price": 1084000.0,
-      "change_pct": -4.75,
+      "price": NaN,
+      "change_pct": NaN,
       "pe_ratio": null,
       "pe_ratio_note": null,
       "pb_ratio": null,
       "pb_ratio_note": null,
       "roe": 0.3483,
-      "rsi": 19.66
+      "rsi": 20.14
     },
     {
       "ticker": "214450.KQ",
@@ -25,16 +25,16 @@
       "score": 3,
       "reasons": [
         "ROE 23.2% (높은 자본 효율성, 15% 초과)",
-        "RSI 28.86 (과매도 구간, 저가 매수 기회 가능성)"
+        "RSI 27.89 (과매도 구간, 저가 매수 기회 가능성)"
       ],
-      "price": 223000.0,
-      "change_pct": -2.83,
+      "price": NaN,
+      "change_pct": NaN,
       "pe_ratio": null,
       "pe_ratio_note": null,
       "pb_ratio": null,
       "pb_ratio_note": null,
       "roe": 0.23194,
-      "rsi": 28.86
+      "rsi": 27.89
     },
     {
       "ticker": "005930.KS",
@@ -43,14 +43,14 @@
       "reasons": [
         "ROE 41.6% (높은 자본 효율성, 15% 초과)"
       ],
-      "price": 183700.0,
-      "change_pct": 1.6,
+      "price": NaN,
+      "change_pct": NaN,
       "pe_ratio": null,
       "pe_ratio_note": null,
       "pb_ratio": null,
       "pb_ratio_note": null,
       "roe": 0.41577,
-      "rsi": 45.47
+      "rsi": 48.3
     },
     {
       "ticker": "000660.KS",
@@ -59,14 +59,14 @@
       "reasons": [
         "ROE 92.5% (높은 자본 효율성, 15% 초과)"
       ],
-      "price": 1178000.0,
-      "change_pct": 0.08,
+      "price": NaN,
+      "change_pct": NaN,
       "pe_ratio": null,
       "pe_ratio_note": null,
       "pb_ratio": null,
       "pb_ratio_note": null,
       "roe": 0.92541003,
-      "rsi": 41.9
+      "rsi": 43.69
     },
     {
       "ticker": "402340.KS",
@@ -75,14 +75,14 @@
       "reasons": [
         "ROE 93.7% (높은 자본 효율성, 15% 초과)"
       ],
-      "price": 714000.0,
-      "change_pct": 2.88,
+      "price": NaN,
+      "change_pct": NaN,
       "pe_ratio": null,
       "pe_ratio_note": null,
       "pb_ratio": null,
       "pb_ratio_note": null,
       "roe": 0.93711,
-      "rsi": 36.43
+      "rsi": 40.0
     },
     {
       "ticker": "207940.KS",
@@ -91,14 +91,14 @@
       "reasons": [
         "ROE 16.7% (높은 자본 효율성, 15% 초과)"
       ],
-      "price": 1426000.0,
-      "change_pct": -0.97,
+      "price": NaN,
+      "change_pct": NaN,
       "pe_ratio": null,
       "pe_ratio_note": null,
       "pb_ratio": null,
       "pb_ratio_note": null,
       "roe": 0.16715,
-      "rsi": 61.52
+      "rsi": 59.52
     },
     {
       "ticker": "329180.KS",
@@ -107,14 +107,14 @@
       "reasons": [
         "ROE 29.2% (높은 자본 효율성, 15% 초과)"
       ],
-      "price": 278500.0,
-      "change_pct": -1.42,
+      "price": NaN,
+      "change_pct": NaN,
       "pe_ratio": null,
       "pe_ratio_note": null,
       "pb_ratio": null,
       "pb_ratio_note": null,
       "roe": 0.29247,
-      "rsi": 69.53
+      "rsi": 71.2
     },
     {
       "ticker": "034730.KS",
@@ -123,14 +123,14 @@
       "reasons": [
         "ROE 38.9% (높은 자본 효율성, 15% 초과)"
       ],
-      "price": 531000.0,
-      "change_pct": -0.75,
+      "price": NaN,
+      "change_pct": NaN,
       "pe_ratio": null,
       "pe_ratio_note": null,
       "pb_ratio": null,
       "pb_ratio_note": null,
       "roe": 0.38901,
-      "rsi": 44.84
+      "rsi": 36.92
     },
     {
       "ticker": "010120.KS",
@@ -139,14 +139,14 @@
       "reasons": [
         "ROE 19.9% (높은 자본 효율성, 15% 초과)"
       ],
-      "price": 156100.0,
-      "change_pct": 0.26,
+      "price": NaN,
+      "change_pct": NaN,
       "pe_ratio": null,
       "pe_ratio_note": null,
       "pb_ratio": null,
       "pb_ratio_note": null,
       "roe": 0.19916001,
-      "rsi": 50.6
+      "rsi": 55.08
     },
     {
       "ticker": "298040.KS",
@@ -155,14 +155,14 @@
       "reasons": [
         "ROE 25.1% (높은 자본 효율성, 15% 초과)"
       ],
-      "price": 2196000.0,
-      "change_pct": -0.63,
+      "price": NaN,
+      "change_pct": NaN,
       "pe_ratio": null,
       "pe_ratio_note": null,
       "pb_ratio": null,
       "pb_ratio_note": null,
       "roe": 0.2509,
-      "rsi": 52.67
+      "rsi": 49.8
     }
   ]
 }
