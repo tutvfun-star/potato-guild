@@ -1,14 +1,31 @@
 {
-  "generated_at": "2026-12-28T17:07:35.080674+00:00",
+  "generated_at": "2026-12-29T15:20:19.935581+00:00",
   "universe_size": 133,
   "candidates": [
+    {
+      "ticker": "034730.KS",
+      "name": "SK",
+      "score": 3,
+      "reasons": [
+        "ROE 38.9% (높은 자본 효율성, 15% 초과)",
+        "RSI 28.57 (과매도 구간, 저가 매수 기회 가능성)"
+      ],
+      "price": NaN,
+      "change_pct": NaN,
+      "pe_ratio": null,
+      "pe_ratio_note": null,
+      "pb_ratio": null,
+      "pb_ratio_note": null,
+      "roe": 0.38901,
+      "rsi": 28.57
+    },
     {
       "ticker": "003230.KS",
       "name": "삼양식품",
       "score": 3,
       "reasons": [
         "ROE 34.8% (높은 자본 효율성, 15% 초과)",
-        "RSI 20.14 (과매도 구간, 저가 매수 기회 가능성)"
+        "RSI 27.59 (과매도 구간, 저가 매수 기회 가능성)"
       ],
       "price": NaN,
       "change_pct": NaN,
@@ -17,24 +34,7 @@
       "pb_ratio": null,
       "pb_ratio_note": null,
       "roe": 0.3483,
-      "rsi": 20.14
-    },
-    {
-      "ticker": "214450.KQ",
-      "name": "파마리서치",
-      "score": 3,
-      "reasons": [
-        "ROE 23.2% (높은 자본 효율성, 15% 초과)",
-        "RSI 27.89 (과매도 구간, 저가 매수 기회 가능성)"
-      ],
-      "price": NaN,
-      "change_pct": NaN,
-      "pe_ratio": null,
-      "pe_ratio_note": null,
-      "pb_ratio": null,
-      "pb_ratio_note": null,
-      "roe": 0.23194,
-      "rsi": 27.89
+      "rsi": 27.59
     },
     {
       "ticker": "005930.KS",
@@ -50,7 +50,7 @@
       "pb_ratio": null,
       "pb_ratio_note": null,
       "roe": 0.41577,
-      "rsi": 48.3
+      "rsi": 42.65
     },
     {
       "ticker": "000660.KS",
@@ -66,7 +66,7 @@
       "pb_ratio": null,
       "pb_ratio_note": null,
       "roe": 0.92541003,
-      "rsi": 43.69
+      "rsi": 34.96
     },
     {
       "ticker": "402340.KS",
@@ -82,7 +82,7 @@
       "pb_ratio": null,
       "pb_ratio_note": null,
       "roe": 0.93711,
-      "rsi": 40.0
+      "rsi": 36.01
     },
     {
       "ticker": "207940.KS",
@@ -98,7 +98,7 @@
       "pb_ratio": null,
       "pb_ratio_note": null,
       "roe": 0.16715,
-      "rsi": 59.52
+      "rsi": 60.55
     },
     {
       "ticker": "329180.KS",
@@ -114,14 +114,15 @@
       "pb_ratio": null,
       "pb_ratio_note": null,
       "roe": 0.29247,
-      "rsi": 71.2
+      "rsi": 59.02
     },
     {
-      "ticker": "034730.KS",
-      "name": "SK",
+      "ticker": "086790.KS",
+      "name": "하나금융지주",
       "score": 2,
       "reasons": [
-        "ROE 38.9% (높은 자본 효율성, 15% 초과)"
+        "ROE 9.2% (양호한 수익성, 8% 초과)",
+        "RSI 27.92 (과매도 구간, 저가 매수 기회 가능성)"
       ],
       "price": NaN,
       "change_pct": NaN,
@@ -129,8 +130,8 @@
       "pe_ratio_note": null,
       "pb_ratio": null,
       "pb_ratio_note": null,
-      "roe": 0.38901,
-      "rsi": 36.92
+      "roe": 0.09207,
+      "rsi": 27.92
     },
     {
       "ticker": "010120.KS",
@@ -146,7 +147,7 @@
       "pb_ratio": null,
       "pb_ratio_note": null,
       "roe": 0.19916001,
-      "rsi": 55.08
+      "rsi": 49.7
     },
     {
       "ticker": "298040.KS",
@@ -162,7 +163,7 @@
       "pb_ratio": null,
       "pb_ratio_note": null,
       "roe": 0.2509,
-      "rsi": 49.8
+      "rsi": 47.49
     }
   ]
 }
